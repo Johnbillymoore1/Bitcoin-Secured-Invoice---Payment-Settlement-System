@@ -379,7 +379,6 @@
         )
     )
 )
-
 (define-public (raise-dispute (invoice-id uint) (reason (string-ascii 256)))
     (let
         (
