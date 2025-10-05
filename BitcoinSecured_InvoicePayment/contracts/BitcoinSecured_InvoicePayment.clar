@@ -72,7 +72,6 @@
     uint
     uint
 )
-
 ;; Sequence tracking for time-based operations
 (define-map sequence-tracker
     uint
