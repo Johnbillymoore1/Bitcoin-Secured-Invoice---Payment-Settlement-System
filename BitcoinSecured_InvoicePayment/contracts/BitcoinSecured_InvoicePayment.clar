@@ -224,7 +224,6 @@
         )
     )
 )
-
 (define-private (update-issuer-stats-received (issuer principal) (amount uint))
     (let
         (
