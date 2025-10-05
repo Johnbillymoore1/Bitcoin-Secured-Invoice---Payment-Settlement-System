@@ -293,7 +293,6 @@
         (ok invoice-id)
     )
 )
-
 (define-public (pay-invoice (invoice-id uint) (payment-hash (buff 32)))
     (let
         (
