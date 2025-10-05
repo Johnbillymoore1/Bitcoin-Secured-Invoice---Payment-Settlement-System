@@ -455,7 +455,6 @@
         (ok true)
     )
 )
-
 (define-public (cancel-invoice (invoice-id uint))
     (let
         (
