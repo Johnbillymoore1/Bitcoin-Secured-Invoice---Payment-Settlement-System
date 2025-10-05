@@ -192,7 +192,6 @@
         next
     )
 )
-
 (define-private (update-user-stats-issue (issuer principal) (amount uint))
     (let
         (
