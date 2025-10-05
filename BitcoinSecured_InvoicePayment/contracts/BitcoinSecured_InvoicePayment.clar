@@ -335,7 +335,6 @@
         (ok true)
     )
 )
-
 (define-public (settle-invoice (invoice-id uint))
     (let
         (
