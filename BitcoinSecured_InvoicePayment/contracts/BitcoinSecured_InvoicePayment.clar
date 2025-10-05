@@ -153,7 +153,6 @@
         false
     )
 )
-
 (define-read-only (get-invoice-details-extended (invoice-id uint) (current-sequence uint))
     (match (map-get? invoices invoice-id)
         invoice-data
